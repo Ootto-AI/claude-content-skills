@@ -24,6 +24,7 @@ Claude "skills" that work like a whole content team in one install. The workflow
 | [AI Brain](skills/ai-brain/SKILL.md) | Memory | **Gives Claude permanent memory.** Say "wrap up" and it saves the session to your Obsidian vault (local markdown you own); next session it recalls only what's relevant. The foundation the others run on. |
 | [Agent Reach](skills/agent-reach/SKILL.md) | Scout | **Scrapes the internet for you** — mines Reddit/communities for what people actually want (your topics), finds trending reels to model, and downloads any reel/Short → transcript. The FIND step. Free, no login. *(Bundled from [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach), MIT.)* |
 | [Reel Analyzer](skills/reel-analyzer/SKILL.md) | Researcher | **Feed it any viral reel** — Claude watches it frame by frame + reads the transcript and breaks down the hook, structure, pacing & visuals, so you can model what works. |
+| [Reel Scorecard](skills/reel-scorecard/SKILL.md) | Judge | **Claude judges your Instagram.** Scores each of your reels out of 10 from your real numbers and what is on screen, then says in plain words why your best one worked, why your worst one did not, and the one difference to use next. Works with the [Ootto](https://www.ootto.ai) connector or with links, numbers and screenshots you paste. |
 | [Going Viral](skills/going-viral/SKILL.md) | Strategist | **The strategy above the hook.** Pick the goal (saves / shares / follows / leads) → the emotion that drives it → the hook + funnel built around it. Distilled from 160+ analysed viral reels. |
 | [Viral Hook Writer](skills/viral-hook-writer/SKILL.md) | Hook writer | 10 scroll-stopping hooks for the first 1-3 seconds, ranked for what to test first. |
 | [Hook Mining](skills/hook-mining/SKILL.md) | Hook miner | **Feed it a CSV of hooks that actually performed** (Sandcastles export, your analytics, scraped competitors) — it ranks them, buckets them by psychological pattern, then remixes: the proven structure stays fixed, only the power words get swapped. The opposite of slop. |
@@ -50,6 +51,7 @@ The set referenced from [30 Claude skills to run your Instagram page](https://ww
 - [Competitor Teardown](skills/competitor-teardown/SKILL.md) — the pattern behind a rival's best posts.
 - [Comment Mining](skills/comment-mining/SKILL.md) — your audience already told you what to make.
 - [Content Audit](skills/content-audit/SKILL.md) — what to double down on, and what to stop.
+- [Reel Scorecard](skills/reel-scorecard/SKILL.md) - your reels scored out of 10, and the one difference between your best and your worst.
 
 **Create — idea to finished reel (12)**
 
